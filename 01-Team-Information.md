@@ -8,9 +8,9 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:/Users/CEER/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+href="file:///C:/Users/avyay/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:/Users/CEER/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+href="file:///C:/Users/avyay/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -35,7 +35,7 @@ td
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
-	font-family:Calibri, sans-serif;
+	font-family:"Aptos Narrow", sans-serif;
 	mso-font-charset:0;
 	mso-number-format:General;
 	text-align:general;
@@ -46,21 +46,31 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
-	{border:.5pt solid windowtext;}
+.xl63
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl64
+	{font-size:13.0pt;
+	font-weight:700;
+	font-style:italic;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
 -->
 </style>
 </head>
 
-<body link="#0563C1" vlink="#954F72">
+<body link="#467886" vlink="#96607D">
 
 
-Slno | Name | Roll no | USN
+Sl. No. | Name | Roll No. | USN
 -- | -- | -- | --
-1 | q | 1 | 1
-2 | w | 2 | 2
-3 | e | 3 | 3
-3 | e | 4 | 4
+1 | Avyay A H | 1749 | 01fe26bec203
+2 | Apoorva C | 1748 | 01fe26bec202
+3 | Aditya S | 1746 | 01fe26bec199
+4 | Preeti M | 17 | 01fe26bec205
+5 | Satyajeet | 17 | 01fe26bec
 
 
 
