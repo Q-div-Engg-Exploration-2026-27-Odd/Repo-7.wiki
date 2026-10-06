@@ -11,7 +11,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/avyay/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/avyay/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -159,7 +159,6 @@ td
 	mso-pattern:black none;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -181,4 +180,35 @@ Total |   | 37 | 9 | 0 | 20 | 0
 
 </body>
 
+</html>
+
+## 5.1 JUSTIFICATIONS FOR SCORE GIVEN
+
+<img width="1646" height="705" alt="image" src="https://github.com/user-attachments/assets/86f25046-033b-41c8-9694-56d51e8cdf52" />
+
+## 5.2 SELECTED DESIGN
+
+<img width="1134" height="860" alt="image" src="https://github.com/user-attachments/assets/1959704e-0336-4fbc-a009-8200444264fb" />
+
+## 5.3 PRODUCT ARCHITECTURE
+
+### 5.3.1 FUNCTION CLUSTERING
+
+<img width="865" height="470" alt="image" src="https://github.com/user-attachments/assets/2af040c1-86cd-407d-a196-9f2922071cfa" />
+
+### 5.3.2 SUBSYSTEMS
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Activity 2.2  : Subsystem List
+--
+SL. No. | Subsystem
+1 | Handling Cup
+2 | Labelling
+3 | Cup Filling
+4 | User Input
+
+<!--EndFragment-->
+</body>
 </html>
