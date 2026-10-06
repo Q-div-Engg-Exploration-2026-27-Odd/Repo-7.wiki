@@ -69,7 +69,7 @@ Sl. No. | Name | Roll No. | USN
 1 | Avyay A H | 1749 | 01fe26bec203
 2 | Apoorva C | 1748 | 01fe26bec202
 3 | Aditya S | 1746 | 01fe26bec199
-4 | Preeti M | 17 | 01fe26bec205
+4 | Preeti M | 1751 | 01fe26bec205
 5 | Satyajeet | 17 | 01fe26bec
 
 
