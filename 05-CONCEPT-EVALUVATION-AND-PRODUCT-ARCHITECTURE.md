@@ -289,9 +289,11 @@ Activity   2.2 : Subsystem List
 | 3 | Cup Filling |
 | 4 | User Input |
 
+
+## Activity 2.3 Interaction Details
+<img width="1092" height="547" alt="image" src="https://github.com/user-attachments/assets/25d8ae2a-9f2c-4c8a-88c1-ace2113c3aa8" />
 </body>
 
 </html>
-## Activity 2.3 Interaction Details
-<img width="1092" height="547" alt="image" src="https://github.com/user-attachments/assets/25d8ae2a-9f2c-4c8a-88c1-ace2113c3aa8" />
+
 
