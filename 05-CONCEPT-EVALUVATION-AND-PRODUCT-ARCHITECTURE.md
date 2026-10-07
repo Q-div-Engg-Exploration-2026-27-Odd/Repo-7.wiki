@@ -282,13 +282,12 @@ td
 
 Activity   2.2 : Subsystem List
 --
-SL. No. | Subsystem
-1 | Handling   Cup
-2 | Labelling
-3 | Cup   Filling
-4 | User   Input
-
-
+| SL. No. | Subsystem |
+|:-------:|:----------|
+| 1 | Handling Cup |
+| 2 | Labelling |
+| 3 | Cup Filling |
+| 4 | User Input |
 
 </body>
 
