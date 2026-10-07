@@ -510,7 +510,7 @@ SI.NO | Functions
 
 
 ## Problem Definition version 1.3 <br><br>
-Beverage vending and dispensing businesses need to serve drinks in branded cups quickly, consistently, and with little manual effort. Doing this by hand is slow, error-prone and leads to cups that are misplaced, unlabelled and filled with the chosen beverage. With minimal human intervention, carries cups through detection, positioning, labelling and filling so that every cup is correctly placed, branded, carries cups through detection, positioning, labelling and filling so that every cup is correctly placed, branded, filled with the wrong beverage.so there is need for an automated machine that automatically
+Beverage vending and dispensing businesses need to serve drinks in branded cups quickly, consistently, and with little manual effort. Doing this by hand is slow, error-prone and leads to cups that are misplaced, unlabelled and filled with the chosen beverage. With minimal human intervention, carries cups through detection, positioning, labelling and filling so that every cup is correctly placed, branded, carries cups through detection, positioning, labelling and filling so that every cup is correctly placed, branded, filled with the wrong beverage.so there is need for an automated machine that automatically 
 </body>
 
 </html>
