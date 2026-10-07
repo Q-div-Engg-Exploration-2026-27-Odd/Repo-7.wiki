@@ -15,7 +15,7 @@
 | 10 | Discharge |
 
 ## 4.2  FUNCTION TREE
-<img width="1407" height="572" alt="image" src="https://github.com/user-attachments/assets/34d6cc69-1437-4f2c-bc77-6ef6e0473c31" />
+<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/317474e5-648e-4eae-975b-f16afafdaf5a" />
 
 
 ## 4.3 MORPHOLOGICAL CHART
