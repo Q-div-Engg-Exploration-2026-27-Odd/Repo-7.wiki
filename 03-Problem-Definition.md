@@ -220,7 +220,7 @@ td
 
 Sl. No | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | What is the main goal of the   machine? | To label the cups and dispense the   selected beverage | ✓ |   |  
+1 | What is the main goal of the   machine? | To label the cups and dispense the   selected beverage |  | ✓  |  
 2 | What is the function of the   conveyor belt? | To move cups from one station to   another |   | ✓ |  
 3 | What is the maximum budget for   building the machine? | The machine should be built within   Rs. 5000 |   |   | ✓
 4 | What is the main purpose of   automation in this project? | To reduce manual effort and   improve serving efficiency | ✓ |   |  
