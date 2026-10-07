@@ -225,7 +225,7 @@ Sl. No | Questions | Answers | Objective | Function | Constraint
 3 | What is the maximum budget for   building the machine? | The machine should be built within   Rs. 5000 |   |   | ✓
 4 | What is the main purpose of   automation in this project? | To reduce manual effort and   improve serving efficiency | ✓ |   |  
 5 | What should the machine do when   the user selects a beverage? | It should direct the cup to the   preferred beverage dispensing section |   | ✓ |  
-6 | What is the maximum quantity of   pepsi or coke to be dispensed? | The quantity must not exceed the   defined dispensing limit of cup capacity |   |   | ✓
+6 | What is the maximum quantity of   pepsi or coke to be dispensed? | The quantity must not exceed the   250mL dispensing limit of cup capacity |   |   | ✓
 7 | How much time should it take to   complete the process? | The machine should reduce the time   needed to serve a cup of coke. | ✓ |   |  
 8 | What is the function of the   labelling mechanism? | It should label the cups with the   brand name and logo |   | ✓ |  
 9 | Can machine dispense both   beverages into the same cup at once? | No, it must dispense the beverage   selected by the user. |   |   | ✓
@@ -240,8 +240,6 @@ Sl. No | Questions | Answers | Objective | Function | Constraint
 18 | What safety condition must the   machine satisfy? | Electrical components must be   protected from contact with spilled liquids. |   |   | ✓
 19 | What should the machine maximize   regarding user satisfaction? | The machine should maximize   convenience and ease of use. | ✓ |   |  
 20 | What is the function of the cup   stopper mechanism? | It holds the cup in the correct   position during labelling and filling. |   | ✓ |  
-21 | What is the maximum temperature the machine's   components should withstand? | Components near the beverage dispensing section   must withstand the operating temperature of the hot liquid. |   |   | ✓
-
 
 
 
@@ -256,7 +254,7 @@ Sl. No | Questions | Answers | Objective | Function | Constraint
 Sl No. | Observation | Requirement
 -- | -- | --
 1 | Budget | Within Rs.5000
-2 | Quantity | Must not exceed the   dispensing limit of cup
+2 | Quantity | Must not exceed the   250mL
 3 | Time Limit | work fine atleast for 3   hours
 4 | Size | Fit within available space
 5 | Function | It should label the cups   with label and logo
@@ -419,11 +417,9 @@ SI.NO | Constraints
 -- | --
 1 | Budget within Rs.5000
 2 | Quantity should not exceed the limit of the cup
-3 | Machine must dispense the beverage selected by the   user
-4 | The Machine must fit within the available space.
-5 | The Machine should process a maximum of 20 cups per   hour
-6 | Electrical components must be protected from spilled   liquids.
-7 | Machine components should withstand with operating   temperature of hot liquid
+3 | The Machine must fit within the available space.
+4 | The Machine should process a maximum of 20 cups per   hour
+5 | Machine components should withstand with operating   temperature of hot liquid
 
 ## Problem Definition version 1.2
 
