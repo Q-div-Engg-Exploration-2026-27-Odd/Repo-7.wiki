@@ -1,20 +1,18 @@
 # <u><i> Establishing Functions</u> - Cup Labelling and Filling Machine</i>
 <br> <br>
 ## 4.1 ESTABLISHING FUNCTIONS
-┌─────────┬──────────────────────┐\
- │ Sl. No. │ Function │\
- ├─────────┼──────────────────────┤\
- │ 1 │ Cup Loading │\
- │ 2 │ Cup Detection │\
- │ 3 │ Cup Positioning │\
- │ 4 │ Label Feeding │\
- │ 5 │ Label Application │\
- │ 6 │ Label Inspection │\
- │ 7 │ Transfer │\
- │ 8 │ Filling │\
- │ 9 │ Fill Inspection │\
- │ 10 │ Discharge │\
- └─────────┴──────────────────────┘
+| Sl. No. | Function |
+|---------:|----------|
+| 1 | Cup Loading |
+| 2 | Cup Detection |
+| 3 | Cup Positioning |
+| 4 | Label Feeding |
+| 5 | Label Application |
+| 6 | Label Inspection |
+| 7 | Transfer |
+| 8 | Filling |
+| 9 | Fill Inspection |
+| 10 | Discharge |
 
 ## 4.2  FUNCTION TREE
 <img width="1407" height="572" alt="image" src="https://github.com/user-attachments/assets/34d6cc69-1437-4f2c-bc77-6ef6e0473c31" />
