@@ -26,7 +26,7 @@
 
 ### DESIGN 1
 
-<img width="914" height="1280" alt="image" src="https://github.com/user-attachments/assets/52bff279-4302-46ea-80e9-09ad8b7c2daa" />
+<img width="1134" height="860" alt="image" src="https://github.com/user-attachments/assets/eda7702c-02fa-4f6c-b873-aca78404e581" />
 
 ### DESIGN 2
 <img width="1467" height="1048" alt="image" src="https://github.com/user-attachments/assets/64c119b6-b1f3-497d-a8be-28533ba88321" />
@@ -38,7 +38,7 @@
 
 ### DESIGN 3
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/d745107d-e48e-42af-9fcc-22f80a537638" />
+<img width="1269" height="854" alt="image" src="https://github.com/user-attachments/assets/cd81639a-fbc6-4d98-b809-ab342dbdef20" />
 
 ### DESIGN 4
 
@@ -46,7 +46,7 @@
 
 ### DESIGN 5
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/5f1c1d71-8a8d-48ec-bce4-bf5d79aa946f" />
+<img width="1599" height="1047" alt="image" src="https://github.com/user-attachments/assets/75c8c250-eded-4c60-bafd-1b2cb729bb5c" />
 
 
 
