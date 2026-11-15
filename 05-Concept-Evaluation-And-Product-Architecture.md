@@ -188,7 +188,7 @@ Total |   | 37 | 9 | 0 | 20 | 0
 
 ## 5.2 SELECTED DESIGN
 
-<img width="1134" height="860" alt="image" src="https://github.com/user-attachments/assets/1959704e-0336-4fbc-a009-8200444264fb" />
+<img width="1280" height="928" alt="image" src="https://github.com/user-attachments/assets/4000d768-02a4-4803-b749-d4930c9a01ea" />
 
 ## 5.3 PRODUCT ARCHITECTURE
 
