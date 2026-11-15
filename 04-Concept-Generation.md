@@ -26,7 +26,7 @@
 
 ### DESIGN 1
 
-<img width="1134" height="860" alt="image" src="https://github.com/user-attachments/assets/eda7702c-02fa-4f6c-b873-aca78404e581" />
+<img width="1280" height="928" alt="image" src="https://github.com/user-attachments/assets/02470924-d3de-4b3d-a2a2-555e1b96416a" />
 
 ### DESIGN 2
 <img width="1467" height="1048" alt="image" src="https://github.com/user-attachments/assets/64c119b6-b1f3-497d-a8be-28533ba88321" />
