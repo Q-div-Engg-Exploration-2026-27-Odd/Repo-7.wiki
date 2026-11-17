@@ -54,7 +54,7 @@ This project presents the virtual implementation of a **Semi-Automatic Cup Label
 
 
 # 6.4 Circuit Diagram
-<img width="1600" height="1427" alt="image" src="https://github.com/user-attachments/assets/ae3f8a47-0ed4-47f4-97c9-bdb43ff18767" />
+<img width="1600" height="1474" alt="image" src="https://github.com/user-attachments/assets/41090895-6a4d-4c2b-99a5-78db0c5fcff9" />
 
 # 6.5 Flowchart
 <img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/cfd8816c-02bc-48b7-980e-d69ab9bc67e5" />
