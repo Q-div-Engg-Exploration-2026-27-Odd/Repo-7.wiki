@@ -103,7 +103,7 @@ A geared DC motor is chosen because the machine needs low speed and high torque.
 | Label motor | 1 | 12 V | 0.6 A | 7.2 W |
 | Pump | 2 | 12 V | 0.5 A | 12 W |
 | Solenoid | 2 | 12 V | 1 A | 24 W |
-| Arduino and IR sensor | 1 set | 5 V | 0.15 A | 0.75 W |
+| ESP32 and IR sensor | 1 set | 5 V | 0.30 A | 1.5 W |
 | **Total** | | | | **53.55 W** |
 
 - Total 12 V current: I = 0.8 + 0.6 + 0.5 + 0.5 + 1 + 1 = **4.4 A**
