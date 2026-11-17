@@ -37,7 +37,6 @@ This project presents the virtual implementation of a **Semi-Automatic Cup Label
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4690a40c-2d77-4ae5-b639-2df11e59d5c3" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/09463825-f985-4775-9f63-3979347ed386" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/f618f894-cfe6-4e38-ba30-1d9d8a74cd1b" />
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/0f546b05-29b2-4558-bcc7-e610fbd637e6" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/13e5165e-bd34-4f47-9dbb-50c41d5136dc" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/20536b14-7232-4fcb-8656-ff572457cc22" />
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/e0c0835b-92bd-41a0-b18f-ec062ec8f908" />
