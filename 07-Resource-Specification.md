@@ -13,7 +13,7 @@ An Arduino UNO controls everything through an L298N motor driver and a 4-channel
 
 | Sl. No. | Component | Qty | Function |
 |---|---|---|---|
-| 1 | Arduino UNO | 1 | Main controller |
+| 1 | ESP32 | 1 | Main controller |
 | 2 | L298N motor driver | 1 | Drives the conveyor and roller motors |
 | 3 | 12 V DC geared motor | 2 | Conveyor drive and label roller drive |
 | 4 | 12 V DC pump | 2 | Beverage transfer from the two tanks |
