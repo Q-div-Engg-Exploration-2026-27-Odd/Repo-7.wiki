@@ -20,7 +20,7 @@
 
 ## 4.3 MORPHOLOGICAL CHART
 
-<img width="1372" height="673" alt="image" src="https://github.com/user-attachments/assets/650ecdd0-a0c6-442d-bf44-70cc0c0b8044" />
+<img width="1461" height="721" alt="image" src="https://github.com/user-attachments/assets/cd136594-77b5-498a-a23c-eeecc8649141" />
 
 ## 4.4 GENERATED CONCEPT
 
