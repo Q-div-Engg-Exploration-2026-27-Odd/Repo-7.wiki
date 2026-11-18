@@ -12,15 +12,18 @@ This project presents the virtual implementation of a **Semi-Automatic Cup Label
 
 
 ## Sketch 3
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/04e119b5-695b-4de6-bbb0-1240af888f0d" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/3bb26a83-4fe9-43a0-acab-37d4a5c2b254" />
+
 
 
 ## Sketch 4
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/82c9cfaa-1b36-408d-89cd-3eb5147006e5" />
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/ffe0e427-7262-464d-95c0-9c83eb7f0b67" />
 
 
 ## Sketch 5
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/38d7bebe-9279-4bb8-a3f6-1ef88e04e547" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/42d7a18e-b5c5-49df-85cd-7559a946dd76" />
+
 
 
 # 6.3 3D Models
