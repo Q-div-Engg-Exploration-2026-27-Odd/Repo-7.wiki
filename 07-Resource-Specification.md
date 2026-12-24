@@ -1,6 +1,7 @@
 Component Selection and Calculations: Cup Labelling and Beverage Dispensing Machine
 Updated to match the built machine: one ESP32, two L298N drivers, five geared DC motors, one pump and a 12 V adapter.
 1. Project Overview
+
 The machine (about 2 ft long, final size to be confirmed) performs three operations:
 Cup Placement: The cup is placed on the conveyor by hand. The conveyor carries the cup towards the labelling station.
 Labelling: An IR sensor detects the approaching cup. The belt runs on for a short set delay and stops, so the cup sits between the spin roller and the support roller. A rack-and-pinion support roller (60 rpm motor) pushes in until the end limit switch is pressed. The cup spin roller (200 rpm motor) then rotates the cup while the label feed roller (30 rpm motor) feeds the label from the roll onto it, and a mini 200 rpm motor winds up the used label backing. The support roller then retracts to the home limit switch.
