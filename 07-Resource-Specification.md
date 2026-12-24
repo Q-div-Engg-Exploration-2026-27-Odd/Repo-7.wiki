@@ -1,168 +1,24 @@
-## 1. Project Overview
-The machine (about 2 ft long, final size to be confirmed) performs three operations:
+<html>
+<body>
+<!--StartFragment--><h1 data-lfile-copied-in="52dd9c8c" data-lfile-drawn-in="52dd9c8c" data-lfile-clip="9a617c05efdfbbc833c2e29047dca1ab" data-pm-slice="1 1 []">Component Selection and Calculations: Cup Labelling and Beverage Dispensing Machine</h1><p>Updated to match the built machine: one ESP32, two L298N drivers, five geared DC motors, one pump and a 12 V adapter.</p><h2>1. Project Overview</h2><p>The machine (about 2 ft long, final size to be confirmed) performs three operations:</p><p><strong>Cup Placement:</strong> The cup is placed on the conveyor by hand. The conveyor carries the cup towards the labelling station.</p><p><strong>Labelling:</strong> An IR sensor detects the approaching cup. The belt runs on for a short set delay and stops, so the cup sits between the spin roller and the support roller. A rack-and-pinion support roller (60 rpm motor) pushes in until the end limit switch is pressed. The cup spin roller (200 rpm motor) then rotates the cup while the label feed roller (30 rpm motor) feeds the label from the roll onto it, and a mini 200 rpm motor winds up the used label backing. The support roller then retracts to the home limit switch.</p><p><strong>Beverage Dispensing:</strong> The conveyor carries the labelled cup until a second IR sensor stops it under the nozzle. One R385 pump fills the cup for a set time (5 s by default). The machine then stops by itself and waits for the next press of the Start button. An ESP32 controls everything through two L298N motor drivers and a MOSFET.</p><p>Note: All values below are design assumptions used for preliminary selection. They will be verified against actual component datasheets and measurements during testing.</p><h2>2. Components Used</h2>
+Sl. No. | Component | Qty | Function
+-- | -- | -- | --
+1 | ESP32 DevKit (with extension board) | 1 | Main controller
+2 | L298N motor driver | 2 | Driver 1: conveyor, and label feed with take-up. Driver 2: cup spin roller and support roller
+3 | 12 V DC geared motor, 100 rpm | 1 | Conveyor drive
+4 | 12 V DC geared motor, 60 rpm | 1 | Support roller, rack and pinion
+5 | 12 V DC geared motor, 30 rpm | 1 | Label feed roller (centre shaft)
+6 | 12 V DC geared motor, 200 rpm | 1 | Cup spin (main) roller
+7 | Mini DC geared motor, 200 rpm | 1 | Winds up the used label backing (take-up)
+8 | R385 12 V DC mini water pump | 1 | Beverage transfer
+9 | IRLZ44N logic-level MOSFET with 220 ohm and 10 kohm resistors | 1 | Switches the pump from the ESP32
+10 | IR obstacle sensor | 2 | Cup position at the labelling station and at the nozzle
+11 | Limit switch | 2 | Support roller home and end positions
+12 | Push button | 1 | Start (also stops the machine while it runs)
+13 | 1N4007 flyback diode | 1 | Protects the MOSFET from the pump’s switch-off spike. The motor driver boards have their own diodes
+14 | Buck converter, LM2596 type, 12 V to 5 V, 2 A | 1 | Powers the ESP32 and the IR sensors from the 12 V adapter
+15 | 12 V DC adapter | 1 | Only power source: drivers, motors, pump and (through the buck converter) the ESP32
 
-1. Cup Placement: The cup is manually placed on the conveyor by the user. The conveyor transports the cup towards the labelling station.
-
-2. Labelling: An IR sensor detects the approaching cup and stops the conveyor at the labelling station. A DC motor drives two vertical rollers, which rotate the cup while a roll-fed label is applied to its outer surface.
-
-3. Beverage Dispensing: The user selects a beverage using a push button. One of the two pumps is activated to transfer the selected beverage from its respective tank through a nozzle into the labelled cup.
-An Arduino UNO controls everything through an L298N motor driver and a 4-channel relay module.
-
-> **Note:** All values below are design assumptions used for preliminary selection. They will be verified against actual component datasheets and measurements during testing.
-
-## 2. Components Used
-
-| Sl. No. | Component | Qty | Function |
-|---|---|---|---|
-| 1 | ESP32 | 1 | Main controller |
-| 2 | L298N motor driver | 1 | Drives the conveyor and roller motors |
-| 3 | 12 V DC geared motor | 2 | Conveyor drive and label roller drive |
-| 4 | 12 V DC pump | 2 | Beverage transfer from the two tanks |
-| 5 | 12 V solenoid | 2 | Cup release from the magazine |
-| 6 | 4-channel relay module (5 V) | 1 | Switches the pumps and solenoids |
-| 7 | IR obstacle sensor | 1 | Detects cup position |
-| 8 | Push buttons | 2 | Beverage selection |
-| 9 | Buck converter (12 V to 5 V) | 1 | Powers the Arduino and sensors |
-| 10 | 1N4007 flyback diodes | 4 | Protect against inductive spikes |
-| 11 | 12 V SMPS adapter | 1 | Main power source |
-
-## 3. Load and Torque Calculations
-
-### 3.1 Conveyor Motor
-
-| Parameter | Value |
-|---|---|
-| Moving load (cups and belt) | 3 kg |
-| Coefficient of friction (µ) | 0.3 |
-| Drive roller radius (r) | 0.025 m |
-| Belt speed (v) | 0.05 m/s |
-| Efficiency (η) | 70% |
-| Design factor | 2 |
-
-**Calculations**
-
-- Weight: W = m × g = 3 × 9.81 = **29.43 N**
-- Friction force: F = µ × W = 0.3 × 29.43 = **8.83 N**
-- Torque: T = F × r = 8.83 × 0.025 = **0.221 Nm**
-- Design torque: Td = 0.221 × 2 = **0.442 Nm**
-- Angular speed: ω = v / r = 0.05 / 0.025 = **2 rad/s** (about 19 RPM)
-- Power: P = (Td × ω) / η = (0.442 × 2) / 0.7 = **1.26 W**
-
-### 3.2 Label Roller Motor
-
-| Parameter | Value |
-|---|---|
-| Roller contact force | 5 N |
-| Roller radius | 0.02 m |
-| Roller speed | 30 RPM |
-| Efficiency (η) | 70% |
-| Design factor | 2 |
-
-**Calculations**
-
-- Torque: T = F × r = 5 × 0.02 = **0.1 Nm**
-- Design torque: Td = 0.1 × 2 = **0.2 Nm**
-- Angular speed: ω = 2πN / 60 = 2π × 30 / 60 = **3.14 rad/s**
-- Power: P = (Td × ω) / η = (0.2 × 3.14) / 0.7 = **0.90 W**
-
-### 3.3 Beverage Pumps
-
-| Parameter | Value |
-|---|---|
-| Flow rate (Q) | 1 L/min = 1.667 × 10⁻⁵ m³/s |
-| Delivery head (H) | 2 m |
-| Pump efficiency | about 20% |
-
-**Calculations**
-
-- Hydraulic power: Ph = ρ × g × Q × H = 1000 × 9.81 × 1.667×10⁻⁵ × 2 = **0.327 W**
-- Electrical power needed: 0.327 / 0.2 = **1.64 W**
-- A standard 12 V, 0.5 A (6 W) pump gives enough margin.
-
-### 3.4 Solenoids
-Each solenoid is rated 12 V, 1 A, so P = V × I = 12 × 1 = **12 W each**. The two solenoids are used only for a short time during cup release, not continuously.
-
-## 4. Motor Selection
-
-| Parameter | Conveyor Motor | Label Roller Motor |
-|---|---|---|
-| Voltage | 12 V DC | 12 V DC |
-| Calculated design torque | 0.442 Nm | 0.2 Nm |
-| **Selected torque** | **≥ 0.5 Nm** | **≥ 0.25 Nm** |
-| Calculated power | 1.26 W | 0.90 W |
-| **Selected motor power** | **5–10 W** | **5–10 W** |
-| Speed | about 19 RPM | about 30 RPM |
-| Type | Geared DC motor | Geared DC motor |
-
-A geared DC motor is chosen because the machine needs low speed and high torque. The selected motors are larger than the calculated values to cover starting load and friction.
-
-## 5. Power Requirement
-
-| Component | Qty | Voltage | Current (each) | Power |
-|---|---|---|---|---|
-| Conveyor motor | 1 | 12 V | 0.8 A | 9.6 W |
-| Label motor | 1 | 12 V | 0.6 A | 7.2 W |
-| Pump | 2 | 12 V | 0.5 A | 12 W |
-| Solenoid | 2 | 12 V | 1 A | 24 W |
-| ESP32 and IR sensor | 1 set | 5 V | 0.30 A | 1.5 W |
-| **Total** | | | | **53.55 W** |
-
-- Total 12 V current: I = 0.8 + 0.6 + 0.5 + 0.5 + 1 + 1 = **4.4 A**
-- Buck converter input current: (5 × 0.15) / (12 × 0.85) = **0.074 A**
-- Total current: IT = 4.4 + 0.074 = **4.47 A**
-- With 1.25 safety factor: Id = 4.47 × 1.25 = **5.59 A**
-- Minimum power supply: P = 12 × 5.59 = **67 W**
-
-## 6. Adapter / Battery Selection
-
-### Selected Adapter
-
-| Parameter | Specification |
-|---|---|
-| Type | Regulated SMPS |
-| Input | 230 V AC, 50 Hz |
-| Output | **12 V DC, 10 A (120 W)** |
-| Protection | Overload, short-circuit, over-voltage |
-
-The 10 A rating is above the 5.59 A requirement. This covers the starting surges of the motors, pumps and solenoids.
-
-### Buck Converter
-LM2596-type step-down module, 12 V in and 5 V out at 2 A, to power the Arduino, IR sensor and relay module.
-
-### Alternative: Battery (portable use)
-
-| Parameter | Value |
-|---|---|
-| Type | Sealed lead-acid (SLA) |
-| Rating | 12 V, 7 Ah (84 Wh) |
-| Average load current | about 3 A (estimated) |
-| Run time | (7 × 0.8) / 3 = **about 1.9 hours** |
-
-Run time depends on the real duty cycle of the pumps, motors and solenoids.
-
-## 7. Final Selection Summary
-
-| Sl. No. | Item | Selected Specification | Qty |
-|---|---|---|---|
-| 1 | Conveyor motor | 12 V DC geared, 5–10 W, ≥ 0.5 Nm, about 19 RPM | 1 |
-| 2 | Label roller motor | 12 V DC geared, 5–10 W, ≥ 0.25 Nm, about 30 RPM | 1 |
-| 3 | Beverage pump | 12 V DC, 0.5 A, 6 W, about 1 L/min | 2 |
-| 4 | Solenoid | 12 V DC, 1 A, 12 W, push-pull | 2 |
-| 5 | Motor driver | L298N dual H-bridge | 1 |
-| 6 | Relay module | 4-channel, 5 V, with optocoupler | 1 |
-| 7 | Buck converter | 12 V to 5 V, 2 A | 1 |
-| 8 | Adapter | 12 V, 10 A SMPS | 1 |
-| 9 | Battery (optional) | 12 V, 7 Ah SLA | 1 |
-
-## 8. Safety and Design Notes
-1. Never power motors, pumps or solenoids directly from Arduino pins.
-2. Connect the grounds of the Arduino, driver, relay module and 12 V supply together.
-3. Use flyback diodes (1N4007) across all pumps and solenoids.
-4. The L298N drops about 2 V, so the motors will actually get about 10 V.
-5. Use fuses on the 12 V line.
-6. Use food-grade pumps and tubing for beverages.
-7. Enclose the 230 V AC section properly.
-
-## 9. Conclusion
-Two 12 V geared DC motors are selected for the conveyor and label rollers, based on the calculated torque with a design factor of 2. Two 12 V pumps handle dispensing, and two 12 V solenoids handle cup release. The total estimated load is 53.55 W, so a 12 V, 10 A SMPS is selected as the main supply, with a 12 V to 5 V buck converter for the control electronics. A 12 V, 7 Ah SLA battery is the optional alternative. These are preliminary values and will be verified with the actual components during testing.
-
+<h2>8. Safety and Design Notes</h2><ul><li>Never power motors or the pump directly from ESP32 pins. The ESP32 pins give only a few milliamps, so every load goes through an L298N channel or the MOSFET.</li><li>Connect the grounds of the ESP32, the buck converter, both drivers, the MOSFET and the 12 V adapter together.</li><li>Use a flyback diode (1N4007) across the pump. The L298N boards have their own diodes for the motors.</li><li>The L298N drops about 2 V, so the motors get about 10 V and run a little slower.</li><li>Use a fuse on the 12 V line.</li><li>Keep the take-up spool on a friction slip so it cannot tear the label backing.</li><li>The code limits the time of every movement. If a sensor or limit switch does not respond, the machine stops and reports a fault, so a motor never runs on against its end stop.</li><li>Use food-grade pump tubing for beverages, and keep the electronics shielded from spills.</li><li>Enclose the 230 V AC adapter section properly.</li></ul><h2>9. Conclusion</h2><p>Five geared DC motors are selected for the moving parts: a 100 rpm conveyor, a 30 rpm label feed roller, a 200 rpm cup spin roller, a 60 rpm rack-and-pinion support roller and a mini 200 rpm take-up motor. Each was sized from the calculated design torque with a design factor of 2. One R385 pump handles dispensing, with the fill time set from the measured flow so the cup never overflows. Two L298N drivers and a MOSFET, controlled by an ESP32, drive everything. The total installed load is 36.55 W, the highest load at one time is about 16 W, and a 12 V, 5 A SMPS gives a comfortable margin, with a 12 V to 5 V buck converter for the control electronics. One cup takes about 15 s, well inside the 20 cups per hour limit. These are preliminary values and will be verified with the actual components during testing.</p><!--EndFragment-->
+</body>
+</html>
