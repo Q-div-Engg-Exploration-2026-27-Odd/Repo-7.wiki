@@ -194,7 +194,8 @@ Total |   | 37 | 9 | 0 | 20 | 0
 
 ### 5.3.1 FUNCTION CLUSTERING
 
-<img width="865" height="470" alt="image" src="https://github.com/user-attachments/assets/2af040c1-86cd-407d-a196-9f2922071cfa" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/48a43a32-f406-4138-a016-adf3ca6a32ca" />
+
 
 ### 5.3.2 SUBSYSTEMS
 
