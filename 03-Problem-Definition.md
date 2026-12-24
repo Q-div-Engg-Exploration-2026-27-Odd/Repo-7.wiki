@@ -9,8 +9,7 @@
 <li><a href="#s33">3.3 Client objectives</a></li>
 <li><a href="#s34">3.4 Constraints</a></li>
 <li><a href="#s35">3.5 Functions</a></li>
-<li><a href="#s36">3.6 Working of the machine</a></li>
-<li><a href="#s37">3.7 Components and control</a></li>
+<li><a href="#s37">3.6 Components and control</a></li>
 </ul>
 </nav>
 
@@ -156,7 +155,7 @@
 </div>
 <p>Protection: if a sensor or limit switch does not respond within its time limit, the machine stops and shows the reason as a fault. The Stop button on the dashboard, or pressing the machine’s button again while it runs, stops everything at once.</p>
 
-<!-- 3.7 -->
+<!-- 3.6 -->
 <h2 id="s37">3.7 Components and Control</h2>
 <h3>Motors and pump</h3>
 <div class="tablewrap">
