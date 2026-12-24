@@ -1,5 +1,6 @@
 Component Selection and Calculations: Cup Labelling and Beverage Dispensing Machine
 Updated to match the built machine: one ESP32, two L298N drivers, five geared DC motors, one pump and a 12 V adapter.
+
 **1. Project Overview**
 
 The machine (about 2 ft long, final size to be confirmed) performs three operations:
