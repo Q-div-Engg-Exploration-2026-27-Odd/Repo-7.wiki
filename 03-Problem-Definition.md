@@ -156,7 +156,7 @@
 <p>Protection: if a sensor or limit switch does not respond within its time limit, the machine stops and shows the reason as a fault. The Stop button on the dashboard, or pressing the machine’s button again while it runs, stops everything at once.</p>
 
 <!-- 3.6 -->
-<h2 id="s37">3.7 Components and Control</h2>
+<h2 id="s37">3.6 Components and Control</h2>
 <h3>Motors and pump</h3>
 <div class="tablewrap">
 <table>
