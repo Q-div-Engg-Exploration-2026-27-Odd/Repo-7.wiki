@@ -1,10 +1,11 @@
 ## 1. Project Overview
 The machine (about 2 ft long, final size to be confirmed) performs three operations:
 
-1. **Cup release:** Cups are stacked in a vertical magazine and released one at a time onto the conveyor by two solenoids.
-2. **Labelling:** An IR sensor stops the cup at the label station. A DC motor drives two vertical rollers that rotate the cup and apply the roll-fed label.
-3. **Dispensing:** The user selects a beverage with a push button. One of two pumps fills the cup from its tank through a nozzle.
+1. Cup Placement: The cup is manually placed on the conveyor by the user. The conveyor transports the cup towards the labelling station.
 
+2. Labelling: An IR sensor detects the approaching cup and stops the conveyor at the labelling station. A DC motor drives two vertical rollers, which rotate the cup while a roll-fed label is applied to its outer surface.
+
+3. Beverage Dispensing: The user selects a beverage using a push button. One of the two pumps is activated to transfer the selected beverage from its respective tank through a nozzle into the labelled cup.
 An Arduino UNO controls everything through an L298N motor driver and a 4-channel relay module.
 
 > **Note:** All values below are design assumptions used for preliminary selection. They will be verified against actual component datasheets and measurements during testing.
