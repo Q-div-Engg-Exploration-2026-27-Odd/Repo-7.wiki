@@ -292,14 +292,8 @@ Activity   2.2 : Subsystem List
 
 <html>
 <body>
-<!--StartFragment--><h3><span><strong>Activity 3 – Interaction Details</strong></span></h3><p><span><span><strong>Subsystem 1 – Handling Cup</strong></span></span></p><div><div>
-Interaction Type | Subsystem 2 | Subsystem 3 | Subsystem 4 | Interaction Details
--- | -- | -- | -- | --
-Spatial | Yes | Yes | No | Cup is physically transferred between the conveyor, labelling and filling stations.
-Data | Yes | Yes | Yes | Sensor signals communicate cup position and operating status to the control system.
-Material | Yes | Yes | No | Cup receives the label and beverage during the process.
+<!--StartFragment--><h3><span><strong>
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+Activity 3 – Interaction Details
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/73fc96f5-fa6a-4d48-a626-ca5b34c0323e" />
 
