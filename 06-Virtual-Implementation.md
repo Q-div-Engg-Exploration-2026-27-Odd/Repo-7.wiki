@@ -52,7 +52,7 @@ This project presents the virtual implementation of a **Semi-Automatic Cup Label
 
 
 ## Assembly
-<img width="1081" height="762" alt="image" src="https://github.com/user-attachments/assets/5d175032-19a9-4f1e-9843-dec58905ac2e" />
+<img width="916" height="706" alt="image" src="https://github.com/user-attachments/assets/813028f2-25b3-48cc-a6a9-6a0873170fec" />
 
 # 6.4 Circuit Diagram
 <img width="1067" height="702" alt="image" src="https://github.com/user-attachments/assets/29b020dc-8c62-4486-b687-e7bf7306e1ea" />
