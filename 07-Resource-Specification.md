@@ -2,7 +2,7 @@
 <h2>1. Project Overview</h2>
 
 <p>
-The machine (about 2 ft long, final size to be confirmed) performs
+The machine (about 2 ft long) performs
 three operations:
 </p>
 
